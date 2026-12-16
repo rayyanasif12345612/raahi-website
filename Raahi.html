@@ -1,0 +1,498 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raahi | Your Journey, Our Responsibility</title>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif}
+.hero{
+background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.2)),
+url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+.login-bg{
+background:linear-gradient(90deg,rgba(0,0,0,.65),rgba(0,0,0,.2)),
+url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85') center/cover;
+}
+</style>
+</head>
+
+<body class="bg-white text-gray-900">
+
+<!-- NAVBAR -->
+<header class="bg-white shadow-md sticky top-0 z-50">
+<nav class="max-w-7xl mx-auto px-6 py-5 flex flex-wrap justify-between items-center gap-4">
+
+<a href="#home" class="text-3xl font-bold text-orange-600">Raahi<span class="text-black">.</span></a>
+
+<div class="flex flex-wrap gap-5 items-center font-semibold text-sm md:text-base">
+<a href="#home" class="hover:text-orange-600">Home</a>
+<a href="#services" class="hover:text-orange-600">Services</a>
+<a href="#cars" class="hover:text-orange-600">Our Cars</a>
+<a href="#about" class="hover:text-orange-600">About Us</a>
+<a href="#contact" class="hover:text-orange-600">Contact</a>
+<a href="#login" class="bg-orange-600 text-white px-6 py-3 rounded-full hover:bg-orange-700">Login</a>
+</div>
+
+</nav>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero min-h-[620px] flex items-center text-white">
+
+<div class="max-w-7xl mx-auto px-6 w-full">
+<p class="text-orange-400 font-bold uppercase tracking-widest">Welcome to Raahi</p>
+
+<h1 class="text-5xl md:text-7xl font-bold leading-tight max-w-3xl mt-5">
+Your Journey,<br>Our Responsibility.
+</h1>
+
+<p class="text-lg text-gray-200 mt-6 max-w-xl">
+Experience convenient rides, comfortable journeys and flexible car rental solutions.
+</p>
+
+<div class="flex flex-wrap gap-4 mt-9">
+<a href="#booking" class="bg-orange-600 px-8 py-4 rounded-full font-bold hover:bg-orange-700">Book Your Ride</a>
+<a href="#about" class="border border-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-black">Discover Raahi</a>
+</div>
+</div>
+</section>
+
+<!-- BOOKING SECTION -->
+<section id="booking" class="max-w-6xl mx-auto px-6 py-16">
+
+<div class="bg-white rounded-2xl shadow-xl p-8">
+<p class="text-orange-600 font-bold uppercase tracking-widest">Start Your Trip</p>
+<h2 class="text-3xl font-bold mt-2 mb-7">Plan Your Journey</h2>
+
+<form class="grid md:grid-cols-4 gap-5">
+
+<div>
+<label class="block font-semibold mb-2">Pickup Location</label>
+<input type="text" required placeholder="Enter pickup location" class="w-full border rounded-xl p-3">
+</div>
+
+<div>
+<label class="block font-semibold mb-2">Destination</label>
+<input type="text" required placeholder="Enter destination" class="w-full border rounded-xl p-3">
+</div>
+
+<div>
+<label class="block font-semibold mb-2">Pickup Date</label>
+<input type="date" required class="w-full border rounded-xl p-3">
+</div>
+
+<div class="flex items-end">
+<button type="button" class="w-full bg-orange-600 text-white p-3 rounded-xl font-bold hover:bg-orange-700">Find a Ride</button>
+</div>
+
+</form>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-24 bg-gray-50">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="text-center mb-14">
+<p class="text-orange-600 uppercase font-bold tracking-widest">What We Offer</p>
+<h2 class="text-4xl font-bold mt-3">Our Services</h2>
+<p class="text-gray-500 mt-4">Everything you need for a comfortable journey.</p>
+</div>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="bg-white p-9 rounded-2xl shadow-sm hover:shadow-lg transition">
+<div class="text-5xl mb-5">🚘</div>
+<h3 class="text-2xl font-bold">Private Rides</h3>
+<p class="text-gray-500 mt-4 leading-7">Convenient transportation for everyday travel and special journeys.</p>
+</div>
+
+<div class="bg-white p-9 rounded-2xl shadow-sm hover:shadow-lg transition">
+<div class="text-5xl mb-5">🚗</div>
+<h3 class="text-2xl font-bold">Car Rentals</h3>
+<p class="text-gray-500 mt-4 leading-7">Flexible rental options for personal, family and business travel.</p>
+</div>
+
+<div class="bg-white p-9 rounded-2xl shadow-sm hover:shadow-lg transition">
+<div class="text-5xl mb-5">✈️</div>
+<h3 class="text-2xl font-bold">Airport Transfers</h3>
+<p class="text-gray-500 mt-4 leading-7">Convenient airport transportation for a smooth travel experience.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- OUR CARS -->
+<section id="cars" class="py-24">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="text-center mb-14">
+<p class="text-orange-600 font-bold uppercase tracking-widest">Our Collection</p>
+<h2 class="text-4xl font-bold mt-3">Choose Your Ride</h2>
+<p class="text-gray-500 mt-4">Find a vehicle that suits your journey.</p>
+</div>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="rounded-2xl overflow-hidden shadow-lg border">
+<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=85" class="w-full h-56 object-cover" alt="Luxury sedan">
+<div class="p-6">
+<h3 class="text-2xl font-bold">Luxury Sedan</h3>
+<p class="text-gray-500 mt-2">Comfortable and stylish travel.</p>
+<div class="flex justify-between items-center mt-6">
+<span class="text-orange-600 font-bold text-xl">From $50/day</span>
+<a href="#booking" class="bg-orange-600 text-white px-5 py-2 rounded-full">Book</a>
+</div>
+</div>
+</div>
+
+<div class="rounded-2xl overflow-hidden shadow-lg border">
+<img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=85" class="w-full h-56 object-cover" alt="Premium SUV">
+<div class="p-6">
+<h3 class="text-2xl font-bold">Premium SUV</h3>
+<p class="text-gray-500 mt-2">Space and comfort for every trip.</p>
+<div class="flex justify-between items-center mt-6">
+<span class="text-orange-600 font-bold text-xl">From $70/day</span>
+<a href="#booking" class="bg-orange-600 text-white px-5 py-2 rounded-full">Book</a>
+</div>
+</div>
+</div>
+
+<div class="rounded-2xl overflow-hidden shadow-lg border">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85" class="w-full h-56 object-cover" alt="Sports car">
+<div class="p-6">
+<h3 class="text-2xl font-bold">Sports Car</h3>
+<p class="text-gray-500 mt-2">A stylish choice for special occasions.</p>
+<div class="flex justify-between items-center mt-6">
+<span class="text-orange-600 font-bold text-xl">From $100/day</span>
+<a href="#booking" class="bg-orange-600 text-white px-5 py-2 rounded-full">Book</a>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT COMPANY -->
+<section id="about" class="py-24 bg-gray-50">
+
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-14 items-center">
+
+<div>
+<img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1000&q=85" class="w-full h-[450px] object-cover rounded-2xl" alt="Comfortable car interior">
+</div>
+
+<div>
+<p class="text-orange-600 font-bold uppercase tracking-widest">About Our Company</p>
+
+<h2 class="text-4xl md:text-5xl font-bold mt-4 leading-tight">
+Moving People Forward, One Journey at a Time.
+</h2>
+
+<p class="text-gray-600 leading-8 mt-6">
+Raahi is a travel and mobility service concept built around a simple idea:
+getting from one place to another should feel easy, comfortable and dependable.
+</p>
+
+<p class="text-gray-600 leading-8 mt-4">
+We bring ride services and car rental options together in one convenient experience.
+Whether you are planning a daily commute, an airport transfer or a longer trip,
+Raahi aims to make your journey simpler.
+</p>
+
+<p class="text-gray-600 leading-8 mt-4">
+Our focus is on convenience, flexibility and a customer-friendly experience
+at every stage of travel.
+</p>
+
+<a href="#contact" class="inline-block bg-orange-600 text-white px-8 py-3 rounded-full mt-7 font-bold">Talk to Our Team</a>
+</div>
+
+</div>
+</section>
+
+<!-- MISSION AND VISION -->
+<section class="bg-gray-900 text-white py-24">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="text-center mb-14">
+<p class="text-orange-400 font-bold uppercase tracking-widest">Our Purpose</p>
+<h2 class="text-4xl font-bold mt-3">What Drives Us</h2>
+</div>
+
+<div class="grid md:grid-cols-2 gap-14">
+
+<div class="border-l-4 border-orange-500 pl-8">
+<h3 class="text-3xl font-bold">Our Mission</h3>
+<p class="text-gray-300 leading-8 mt-5">
+To make everyday travel more convenient by bringing accessible ride
+and rental options into one straightforward experience.
+We aim to put customer convenience at the centre of every journey.
+</p>
+</div>
+
+<div class="border-l-4 border-orange-500 pl-8">
+<h3 class="text-3xl font-bold">Our Vision</h3>
+<p class="text-gray-300 leading-8 mt-5">
+To build a trusted mobility brand where people can plan their journeys
+with greater confidence, flexibility and comfort.
+We want to make travel planning simpler for everyone.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="py-24">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="text-center mb-14">
+<p class="text-orange-600 font-bold uppercase tracking-widest">The Raahi Difference</p>
+<h2 class="text-4xl font-bold mt-3">Why Choose Us?</h2>
+</div>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="p-8 bg-gray-50 rounded-2xl">
+<div class="text-4xl text-orange-600 mb-5">✓</div>
+<h3 class="text-xl font-bold">Convenient Planning</h3>
+<p class="text-gray-500 mt-3 leading-7">Explore travel options in one simple place and plan your journey with ease.</p>
+</div>
+
+<div class="p-8 bg-gray-50 rounded-2xl">
+<div class="text-4xl text-orange-600 mb-5">↗</div>
+<h3 class="text-xl font-bold">Flexible Options</h3>
+<p class="text-gray-500 mt-3 leading-7">Choose between ride services and rental options according to your needs.</p>
+</div>
+
+<div class="p-8 bg-gray-50 rounded-2xl">
+<div class="text-4xl text-orange-600 mb-5">♡</div>
+<h3 class="text-xl font-bold">Customer Focus</h3>
+<p class="text-gray-500 mt-3 leading-7">A service experience designed around customer needs and convenience.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="py-24 bg-gray-50">
+
+<div class="max-w-3xl mx-auto px-6">
+
+<div class="text-center mb-12">
+<p class="text-orange-600 font-bold uppercase tracking-widest">FAQs</p>
+<h2 class="text-4xl font-bold mt-3">Frequently Asked Questions</h2>
+</div>
+
+<div class="space-y-4">
+
+<details class="bg-white rounded-xl p-6 shadow-sm">
+<summary class="font-bold text-lg">How can I book a ride?</summary>
+<p class="text-gray-500 mt-4">Use the booking section to enter your pickup location, destination and travel date.</p>
+</details>
+
+<details class="bg-white rounded-xl p-6 shadow-sm">
+<summary class="font-bold text-lg">Can I rent a car for multiple days?</summary>
+<p class="text-gray-500 mt-4">Our rental service concept is designed for both short and longer journeys.</p>
+</details>
+
+<details class="bg-white rounded-xl p-6 shadow-sm">
+<summary class="font-bold text-lg">Do you offer airport transfers?</summary>
+<p class="text-gray-500 mt-4">Airport transfers are included in our proposed service options.</p>
+</details>
+
+<details class="bg-white rounded-xl p-6 shadow-sm">
+<summary class="font-bold text-lg">How can I contact Raahi?</summary>
+<p class="text-gray-500 mt-4">You can use the Contact Us section to send an enquiry.</p>
+</details>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT US -->
+<section id="contact" class="py-24">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="text-center mb-14">
+<p class="text-orange-600 font-bold uppercase tracking-widest">Get In Touch</p>
+<h2 class="text-4xl font-bold mt-3">Let's Talk About Your Journey</h2>
+<p class="text-gray-500 mt-4">Have a question? We would be happy to hear from you.</p>
+</div>
+
+<div class="grid md:grid-cols-2 gap-12">
+
+<div class="bg-gray-900 text-white p-9 rounded-2xl">
+
+<h3 class="text-3xl font-bold">Contact Information</h3>
+
+<p class="text-gray-300 leading-8 mt-5">
+Whether you need information about our services, have a question about a journey
+or want to share feedback, get in touch with the Raahi team.
+</p>
+
+<div class="mt-10 space-y-8">
+
+<div>
+<p class="text-orange-400 font-bold">Email Address</p>
+<a href="mailto:YOUR_EMAIL@example.com" class="text-lg mt-2 inline-block">YOUR_EMAIL@example.com</a>
+</div>
+
+<div>
+<p class="text-orange-400 font-bold">Phone Number</p>
+<p class="text-lg mt-2">YOUR_PHONE_NUMBER</p>
+</div>
+
+<div>
+<p class="text-orange-400 font-bold">Office Address</p>
+<p class="text-lg mt-2">YOUR_COMPANY_ADDRESS</p>
+</div>
+
+<div>
+<p class="text-orange-400 font-bold">Business Hours</p>
+<p class="text-lg mt-2">YOUR_BUSINESS_HOURS</p>
+</div>
+
+</div>
+</div>
+
+<div class="bg-white p-9 rounded-2xl shadow-xl border">
+
+<h3 class="text-2xl font-bold mb-7">Send Us a Message</h3>
+
+<form action="mailto:YOUR_EMAIL@example.com" method="post" enctype="text/plain">
+
+<label class="block font-semibold mb-2">Full Name</label>
+<input name="Name" type="text" required placeholder="Enter your full name" class="w-full border rounded-lg p-3 mb-5">
+
+<label class="block font-semibold mb-2">Email Address</label>
+<input name="Email" type="email" required placeholder="Enter your email" class="w-full border rounded-lg p-3 mb-5">
+
+<label class="block font-semibold mb-2">Subject</label>
+<input name="Subject" type="text" required placeholder="What is this about?" class="w-full border rounded-lg p-3 mb-5">
+
+<label class="block font-semibold mb-2">Your Message</label>
+<textarea name="Message" rows="5" required placeholder="Write your message here..." class="w-full border rounded-lg p-3 mb-6"></textarea>
+
+<button type="submit" class="w-full bg-orange-600 text-white py-4 rounded-xl font-bold hover:bg-orange-700">
+Send Message
+</button>
+
+</form>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- LOGIN SECTION -->
+<section id="login" class="login-bg py-24 px-6">
+
+<div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+<div class="text-white">
+<p class="text-orange-400 uppercase font-bold tracking-widest">Your Account</p>
+<h2 class="text-5xl font-bold mt-5 leading-tight">Welcome Back to Raahi.</h2>
+<p class="text-gray-200 text-lg mt-6 leading-8">
+Access your account and stay connected with your travel experience.
+Your next journey starts here.
+</p>
+</div>
+
+<div class="bg-white rounded-3xl shadow-2xl p-8 md:p-10">
+
+<a href="#home" class="text-3xl font-bold text-orange-600">Raahi.</a>
+
+<h3 class="text-3xl font-bold mt-8">Sign In</h3>
+<p class="text-gray-500 mt-2">Enter your details to access your account.</p>
+
+<form class="mt-8">
+
+<label class="block font-semibold mb-2">Email Address</label>
+<input type="email" required placeholder="name@example.com" class="w-full border rounded-xl p-4 mb-6 focus:outline-none focus:border-orange-500">
+
+<div class="flex justify-between mb-2">
+<label class="font-semibold">Password</label>
+<a href="mailto:YOUR_EMAIL@example.com?subject=Password%20Reset" class="text-orange-600 text-sm font-semibold">Forgot Password?</a>
+</div>
+
+<input type="password" required placeholder="Enter your password" class="w-full border rounded-xl p-4 focus:outline-none focus:border-orange-500">
+
+<div class="flex items-center justify-between mt-5">
+<label class="flex gap-2 items-center text-gray-600 text-sm">
+<input type="checkbox" class="accent-orange-600"> Remember me
+</label>
+<span class="text-gray-400 text-sm">Secure sign in</span>
+</div>
+
+<button type="button" class="w-full bg-orange-600 text-white py-4 rounded-xl font-bold mt-8 hover:bg-orange-700">
+Sign In
+</button>
+
+</form>
+
+<p class="text-center text-gray-500 text-sm mt-7">
+Need help with your account?
+<a href="#contact" class="text-orange-600 font-bold">Contact Us</a>
+</p>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-950 text-white pt-14 pb-8">
+
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+
+<div>
+<h2 class="text-3xl font-bold text-orange-500">Raahi.</h2>
+<p class="text-gray-400 mt-4 leading-7">
+Your journey, our responsibility. Discover a simpler way to travel.
+</p>
+</div>
+
+<div>
+<h3 class="text-xl font-bold">Quick Links</h3>
+<div class="flex flex-col gap-3 mt-5 text-gray-400">
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#cars">Our Cars</a>
+<a href="#about">About Us</a>
+<a href="#contact">Contact Us</a>
+<a href="#login">Login</a>
+</div>
+</div>
+
+<div>
+<h3 class="text-xl font-bold">Contact Information</h3>
+<p class="text-gray-400 mt-5">YOUR_EMAIL@example.com</p>
+<p class="text-gray-400 mt-3">YOUR_PHONE_NUMBER</p>
+<p class="text-gray-400 mt-3">YOUR_COMPANY_ADDRESS</p>
+</div>
+
+</div>
+
+<div class="max-w-7xl mx-auto px-6 border-t border-gray-800 mt-12 pt-7 text-center text-gray-500">
+© 2026 Raahi. All rights reserved.
+</div>
+
+</footer>
+
+</body>
+</html>
